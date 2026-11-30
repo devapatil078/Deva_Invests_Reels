@@ -27,6 +27,12 @@ Formats only; never copy anyone's script, visuals or wording. The CONTENT_STRATE
 | **OUR data (Nov 15-22, Instagram):** hidden math on something the viewer already buys/owns wins: café $5 tap 924 views / 13.1 s / 37% skip; gift card $50 → $123: 365 / 16.4 s (best watch time) / 35% skip; $100 dinner 492; Costco 465. Investor-jargon and unpopular-truth hooks trail: Zestimate 124 / 60% skip; 1% rule 144 / 70% skip. The owner's own first-person deal post reached 521. |
 Takeaways: keep "your $X <thing you buy/own>" hooks with a small surprising number; aim send asks at a named group ("someone about to sell their house", "every homeowner"); next would-you-rather: "same $X, two or three choices" with kit characters side by side.
 
+## Sunday refresh, Nov 29 2026 (vidIQ outlier search, Instagram + TikTok, last 30 days, creators under 200K followers; plus our own Metricool numbers)
+- **Would-you-rather split screen still the biggest outlier in the niche:** @landflippingsimplified "Would you rather flip land or flip houses?" 8.2M views (1,132x the creator's median, 13K followers). Our own best Flipping reel is also a WYR (deck vs stone, 323 views, 39% skip). Keep WYR in the rotation (never twice in a row).
+- **Probate / "dead people" hook is the hottest flipping-adjacent hook this month:** 4 separate small creators at 20-92x their median (@maxclosesdeals 335K, @nephy_invests 255K, @krisfindsrealestate 119K, @nephy_flipz 179K TikTok), all "$X a month from dead people". They are talking-head tool pitches (we never promote tools outside the kits), but the idea behind it (inherited houses sell below market) is sourceable and fits a calm, factual hidden-math reel. The owner's own probate post did 537 views.
+- **Itemized "total cost" updates keep winning:** @spencerbuildshouses "Duplex total cost update" 72K (11x). Supports the real-breakdown format (format 5): one deal, every dollar itemized.
+- **Our numbers (Instagram, Nov 22-29):** the lowest 3-second skip so far is the Business Christmas-tree reel (29.4%, 13.2 s watched); "Your $X <everyday thing>" hooks keep the best hold (skip 29-40%). Investor-jargon hooks (Zestimate, 3x rent, city ROI tables) skip most (50-60%). Shares, saves and comments are still about 0 on every reel.
+
 ## Rules for every reel
 1. **Hook, 0-2 s:** the cover flashes first, then the first spoken line, at most 10 words, carrying a concrete number and tension. Use one of these patterns:
    - "Would you rather X or Y?"
