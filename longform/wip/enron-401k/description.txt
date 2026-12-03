@@ -1,0 +1,36 @@
+Twenty-five years ago, Enron filed for bankruptcy, and its workers' 401(k)s were frozen while the stock collapsed. This Enron documentary follows the money: how the retirement plan filled up with Enron stock, what insiders did, and how little came back.
+
+CHAPTERS
+0:00 Frozen: the 401(k) lockdown
+0:44 Enron at 25
+1:42 One stock: how the 401(k) filled up with Enron
+4:08 The summer of 2001
+6:13 The lockdown
+8:20 The last weeks
+10:09 The bill
+11:39 What came back
+13:56 The real trap
+
+KEY SOURCES
+- US Senate, "Retirement Insecurity: 401(k) Crisis at Enron", Feb 5, 2002 (S. Hrg. 107-378): https://www.govinfo.gov/content/pkg/CHRG-107shrg78616/html/CHRG-107shrg78616.htm
+- US Senate HELP Committee hearing, Feb 7, 2002 (S. Hrg. 107-464): https://www.govinfo.gov/content/pkg/CHRG-107shrg77706/html/CHRG-107shrg77706.htm
+- Sen. Lieberman opening statement, Feb 5, 2002: https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/lieberman020502.pdf
+- GAO-02-480T, Private Pensions: Key Issues to Consider Following the Enron Collapse: https://www.gao.gov/assets/a109117.html
+- Congressional Research Service RL31282 (Tittle v. Enron and fiduciary duties): https://www.everycrsreport.com/reports/RL31282.html
+- SEC charges against Kenneth Lay, July 8, 2004: https://www.sec.gov/news/press/2004-94.htm and https://www.sec.gov/litigation/litreleases/2004/lr18776.htm
+- Enron Q3 2001 earnings release (Oct 16, 2001): https://picker.uchicago.edu/Enron/EarningsRelease%2810-16-01%29.pdf
+- CNN Money, "401(k) investors sue Enron", Nov 26, 2001: https://money.cnn.com/2001/11/26/401k/q_retire_enron_re/
+- CNN Money, "Enron faces SEC probe", Oct 22, 2001: https://money.cnn.com/2001/10/22/companies/enron/index.htm
+- Northern Trust statement to the Senate (freeze dates): https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/020502Szathmary.pdf
+- Senate Commerce Committee hearing, Dec 18, 2001 (Charles Prestwood): https://www.govinfo.gov/content/pkg/CHRG-107shrg82282/html/CHRG-107shrg82282.htm
+- US Department of Labor, July 11, 2005: https://www.dol.gov/newsroom/releases/ebsa/ebsa20050711 and Feb 16, 2006: https://www.dol.gov/newsroom/releases/ebsa/ebsa20060216-1
+- NBC News, "Judge OKs billions to Enron shareholders" ($7.2B): https://www.nbcnews.com/news/amp/wbna26626835
+- DOJ, Skilling resentenced (2013): https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges
+- SEC final rule on blackout-period trading (Sarbanes-Oxley §306): https://www.sec.gov/files/rules/final/34-47225.htm
+- Pension Protection Act diversification rule (Federal Register, May 19, 2010): https://www.govinfo.gov/content/pkg/FR-2010-05-19/html/2010-11924.htm
+Full fact table with every figure and source is kept with the project.
+
+This video is for education only. It is not financial, investment, legal or tax advice. Loss figures are estimates from the public record, and the freeze start date differs between sources (Oct 17 vs Oct 29); both are shown. The SEC's statements about Kenneth Lay are allegations; he denied wrongdoing, and his conviction was vacated after his death in 2006. Figures are as reported by the sources above and rounded. Documents and chat windows on screen are labelled recreations, not the originals; the $100,000 example is an illustration, not a real account. Enron and other names are used for identification only; no logos are shown.
+Narration: Piper text-to-speech, LibriTTS voice model (CC BY 4.0). Music and sound effects: original.
+
+#enron #401k #documentary
