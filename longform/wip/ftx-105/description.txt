@@ -1,0 +1,37 @@
+FTX paid its customers back 105% of their claims, and many still lost. The FTX bankruptcy froze every claim at November 11, 2022 prices (bitcoin: $16,871), so here is who actually lost the money in the FTX collapse, told from the court record. If you just watched The Altruists on Netflix or The Boy Who Stole Billions? on Prime Video, this is the part they leave out: the payout.
+
+CHAPTERS
+0:00 Paid 105%, still lost
+0:46 FTX: who actually lost the money
+1:47 The run: Nov 2 to Nov 11, 2022
+3:56 The hole: John J. Ray III, the trial, the sentence
+5:39 The frozen price: the conversion table and Judge Dorsey's ruling
+7:55 Where $11 billion came from
+9:35 The payouts: 72%, 54%, 120%, 105%
+11:35 One coin: $17,715 vs $48,235
+13:30 Two courts: the Second Circuit and the bankruptcy rule
+15:17 Your call
+
+KEY SOURCES
+- US Bankruptcy Court (D. Del.), Judge John T. Dorsey, Memorandum Opinion and Order on estimation of digital asset claims, June 26, 2024: https://deb.uscourts.gov/sites/deb/files/opinions//FTX%20Opinion%20and%20Order%20Digital%20Asset%20Estimation.pdf
+- US Department of Justice, Bankman-Fried sentenced to 25 years, Mar 28, 2024: https://www.justice.gov/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes
+- NPR, guilty on all seven counts, Nov 2, 2023: https://www.npr.org/2023/11/02/1210364969/sam-bankman-fried-is-found-guilty-of-all-seven-charges
+- Axios, John J. Ray III first-day declaration, Nov 17, 2022: https://www.axios.com/2022/11/17/ftx-bankruptcy-sbf-john-ray-declaration
+- John J. Ray III, House Financial Services testimony, Dec 13, 2022: https://democrats-financialservices.house.gov/UploadedFiles/HHRG-117-BA00-Wstate-RayJ-20221213.pdf
+- CoinDesk, Binance to sell FTT, Nov 6, 2022: https://www.coindesk.com/business/2022/11/06/binance-sells-holdings-of-ftx-token-as-alameda-ceo-defends-firms-financial-condition/
+- The Block, FTX withdrawals stop, Nov 8, 2022: https://theblock.co/post/184176/ftx-appears-to-have-stopped-processing-withdrawals-on-chain-data-show
+- NPR, FTX plan (118%, May 2024): https://www.npr.org/2024/05/09/1250133251/ftx-says-it-will-return-money-to-most-of-its-customers
+- FTX Recovery Trust, second distribution (May 30, 2025): https://seekingalpha.com/pr/20106402-ftx-recovery-trust-to-distribute-more-than-5-billion-to-creditors-in-second-distribution-on
+- FTX, next distribution date (May 26, 2026): https://www.prnewswire.com/news-releases/ftx-sets-next-distribution-date-and-amends-proposed-disputed-claims-reserve-reduction-302782254.html
+- Fifth distribution, 105% cumulative (July 2026): https://www.cryptopolitan.com/ftx-schedules-fifth-wave-of-900-million/
+- BNN Bloomberg, $950 million in fees (Feb 26, 2025): https://bnnbloomberg.ca/markets/crypto/2025/02/26/ftxs-us950-million-bankruptcy-fees-among-costliest-since-lehman
+- The Block, restricted-jurisdictions motion (July 2025) and its withdrawal (Nov 2025): https://www.theblock.co/news/markets/2025-07-04-ftx-creditor-claims-new-filing-361070 and https://www.theblock.co/news/business/2025-11-03-ftx-withdraws-motion-limit-repayments-377395
+- The Block, Second Circuit rejects the appeal, June 12, 2026: https://www.theblock.co/news/markets/2026-06-12-appeals-court-rejects-sam-bankman-frieds-bid-for-new-trial-in-ftx-fraud-case-404637
+- Supreme Court docket No. 26-349: https://www.supremecourt.gov/docket/docketfiles/html/public/26-349.html
+- Fortune, bitcoin price on Dec 10, 2026: https://fortune.com/article/price-of-bitcoin-12-10-2026/
+Full fact table with every figure and source is kept with the project.
+
+This video is for education only. It is not financial, investment, legal or tax advice. Bankman-Fried was convicted and his appeal was rejected; he disputes the verdict and his petition to the US Supreme Court is pending. Caroline Ellison pleaded guilty and cooperated. Valuing claims on the petition date is standard bankruptcy practice and was approved by the court. Recovery percentages are cumulative as announced by FTX through the July 31, 2026 distribution; more distributions may follow. The one-bitcoin and $10,000 customers are illustrations, not real accounts; bitcoin's price ($48,235) is a snapshot from Dec 10, 2026 and changes daily. Figures are as reported by the sources above and rounded. Documents and chat windows on screen are labelled recreations, not the originals. FTX, Alameda, Binance and other names are used for identification only; no logos are shown.
+Narration: Piper text-to-speech, LibriTTS voice model (CC BY 4.0). Music and sound effects: original.
+
+#FTX #Bitcoin #Documentary
