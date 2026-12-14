@@ -68,3 +68,11 @@ Takeaways: keep "your $X <thing you buy/own>" hooks with a small surprising numb
 - Business everyday-object reels are still the channel's top views (Dollar Tree 1,239, gas station 1,133).
 - Shares, saves and comments remain ~0 per reel (gym: 1 share, 1 save); the ask type (send / keyword / question) still makes no visible difference.
 - vidIQ outlier searches skipped this week (kept the run lean); no new outside patterns added.
+
+## Sunday refresh, Dec 13 2026 (FLIPPING run; our own Instagram numbers, Dec 6 - Dec 13, views / avg watch s / skip %)
+- Flipping: the Cost vs. Value would-you-rather on a visible home item won again: heat pump vs garage door 333 / 12.1 / 35.2 (best flipping reel of the week, 2x the next), basement 193 / 10.6 / 33.9. Money-mechanics hooks lost: agents' commission 153 / 8.9 / 47.4, taxes 145 / 9.3 / 48.4, 11 vs 13 months 134 / 7.5 / 46.2, hard money 125 / 6.2 / 48.3.
+- Business: everyday price + hidden number still wins by 5-10x: barber 1,376 / 16.6 / 24.3, pizza 1,303 / 15.7 / 27.5, cocktail 1,176 / 12.2 / 28.7, hotel 1,143 / 12.8 / 38.2. The abstract survival-rate reel (no object, no price) fell to 143 / 8.6 / 46.0.
+- Rentals: loan/fee math skips most: points 113 / 5.1 / 63.8, condo fee 114 / 5.6 / 54.8. Visible items hold better (pets 146 / 10.9 / 39.1, washer 134 / 8.6 / 45.0).
+- Pattern (evidence above): skip rate under ~36% only when the first frame shows a physical thing the viewer can see and price (a haircut, a pizza, a garage door, a basement). Abstract money words in the hook (points, fees, taxes, loans, survival rates) push skip to 46-64%. Keep the hook object visible in frame 1 and say its price in the first 2 s.
+- Asks: still no measurable difference between send / keyword / question (shares, saves, comments ~0-2 per reel).
+- Toolkit check (Dec 13): drive.google.com, tally.so and most tool sites are blocked from the run's sandbox, so links were not opened; web search shows the free plans still exist (DealCheck free Starter plan, up to 15 saved properties; Wave Starter free with unlimited invoicing; Rentometer's pricing page now headlines "3 free rent estimates + 1 Pro report").
