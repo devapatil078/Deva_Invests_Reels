@@ -191,7 +191,7 @@ def shelves(img, d, t, dur, c, line1, empty_at=None, line2=None, l2_at=None, src
 def shortfall(img, d, t, dur, c, a_at=None, src=None):
     text(d, "HOLIDAY 2017 · PROFIT AGAINST BUDGET (EBITDA)", W / 2, 100, 34, "semi", GOLD, "c", a=A(t, 0), track=3)
     line(d, 300, 300, 1620, 300, (120, 130, 155), 5, A(t, 0)); text(d, "THE BUDGET", 300, 235, 36, "bold", MUTED, a=A(t, 0.1), rise=0)
-    p = ease_io(A(t, min(0.6, _at(c, a_at, 0.6)), 1.6)); y = 300 + 420 * p
+    p = ease_io(A(t, min(0.6, _at(c, a_at, 0.6)), 1.6)); y = max(306, 300 + 420 * p)
     d.rectangle([700, 304, 1220, y], fill=(120, 30, 36)); d.line([700, y, 1220, y], fill=RED, width=8)
     counter(d, 960, y + 24 if p > 0 else 330, 0, 250, p, 130, "−$", "M", RED, a=1.0)
     if src: source(d, src, A(t, 0.5))
