@@ -19,7 +19,7 @@ os.makedirs(os.path.join(W, "deliver"), exist_ok=True)
 segs = [os.path.join(W, "seg", f"s{i:02d}.mp4") for i in range(10)]
 ONLY = [int(x) for x in sys.argv[sys.argv.index("--only") + 1].split(",")] if "--only" in sys.argv else list(range(10))
 def run(i): subprocess.check_call([sys.executable, "render.py", "segment", str(i), segs[i]], cwd=E)
-with ThreadPoolExecutor(3) as ex: list(ex.map(run, ONLY))
+with ThreadPoolExecutor(4) as ex: list(ex.map(run, ONLY))
 lst = os.path.join(W, "seg", "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in segs))
 silent = os.path.join(W, "seg", "video.mp4")
 subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent])
